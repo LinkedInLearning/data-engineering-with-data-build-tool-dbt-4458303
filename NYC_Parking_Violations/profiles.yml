@@ -1,0 +1,10 @@
+NYC_Parking_Violations:
+  outputs:
+    dev:
+      type: duckdb
+      path: '../data/NYC_Parking_Violations.db'
+    prod:
+      type: duckdb
+      path: '../data/prod_NYC_Parking_Violations.db'
+  target: dev
+  
